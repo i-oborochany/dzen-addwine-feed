@@ -1,7 +1,14 @@
 {
-  "cycle_position": 5,
-  "content_plan_index": 31,
+  "cycle_position": 1,
+  "content_plan_index": 37,
   "history": [
+    {
+      "date": "2026-11-30T07:08:47.537759+00:00",
+      "cycle_position": 5,
+      "topic_type": "content_plan",
+      "title": "Как выбрать штопор для вина и обустроить винный уголок дома",
+      "source_url": "https://addwine.ru/catalogue/category/servirovka/shtopory"
+    },
     {
       "date": "2026-11-29T17:27:14.473129+00:00",
       "cycle_position": 0,
