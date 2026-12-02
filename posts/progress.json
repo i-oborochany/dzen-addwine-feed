@@ -3,6 +3,13 @@
   "content_plan_index": 37,
   "history": [
     {
+      "date": "2026-12-02T07:38:02.308213+00:00",
+      "cycle_position": 2,
+      "topic_type": "russian",
+      "title": "Как донское вино вернулось к столу и в путешествия",
+      "source_url": ""
+    },
+    {
       "date": "2026-12-02T07:09:28.088551+00:00",
       "cycle_position": 1,
       "topic_type": "trend",
@@ -1788,7 +1795,7 @@
       "source_url": ""
     }
   ],
-  "last_russian_post": "2026-11-24T20:32:00.207647+00:00",
+  "last_russian_post": "2026-12-02T07:38:02.308246+00:00",
   "last_digest_post": "2026-11-29T17:27:14.473151+00:00",
   "last_spirits_post": "2026-11-28T21:30:43.868971+00:00",
   "last_food_post": "2026-11-26T19:25:10.566413+00:00",
