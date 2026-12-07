@@ -1,7 +1,14 @@
 {
-  "cycle_position": 2,
+  "cycle_position": 3,
   "content_plan_index": 37,
   "history": [
+    {
+      "date": "2026-12-07T07:09:38.505430+00:00",
+      "cycle_position": 2,
+      "topic_type": "trend",
+      "title": "Дегустация вина дома: пять шагов от оценки цвета до послевкусия",
+      "source_url": ""
+    },
     {
       "date": "2026-12-06T17:40:36.713744+00:00",
       "cycle_position": 0,
