@@ -1,7 +1,14 @@
 {
-  "cycle_position": 3,
+  "cycle_position": 4,
   "content_plan_index": 37,
   "history": [
+    {
+      "date": "2026-12-09T07:16:53.840993+00:00",
+      "cycle_position": 3,
+      "topic_type": "trend",
+      "title": "История вина: как глиняные сосуды и стекло изменили винную культуру",
+      "source_url": ""
+    },
     {
       "date": "2026-12-08T21:49:02.887703+00:00",
       "cycle_position": 3,
