@@ -3,6 +3,13 @@
   "content_plan_index": 37,
   "history": [
     {
+      "date": "2026-12-16T04:41:53.387042+00:00",
+      "cycle_position": 4,
+      "topic_type": "russian",
+      "title": "Донские вина: как читать этикетку и выбирать бутылку",
+      "source_url": ""
+    },
+    {
       "date": "2026-12-14T00:33:51.706187+00:00",
       "cycle_position": 0,
       "topic_type": "digest",
@@ -1858,7 +1865,7 @@
       "source_url": ""
     }
   ],
-  "last_russian_post": "2026-12-08T21:49:02.887735+00:00",
+  "last_russian_post": "2026-12-16T04:41:53.387212+00:00",
   "last_digest_post": "2026-12-14T00:33:51.706211+00:00",
   "last_spirits_post": "2026-12-13T05:29:32.733848+00:00",
   "last_food_post": "2026-12-11T03:01:43.842023+00:00",
