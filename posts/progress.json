@@ -1,7 +1,14 @@
 {
-  "cycle_position": 5,
-  "content_plan_index": 37,
+  "cycle_position": 1,
+  "content_plan_index": 40,
   "history": [
+    {
+      "date": "2026-12-21T07:08:50.043576+00:00",
+      "cycle_position": 5,
+      "topic_type": "content_plan",
+      "title": "Набор аксессуаров для вина: что действительно нужно дома",
+      "source_url": "https://addwine.ru/catalogue/category/izuchenie/podarochnye-nabory_68"
+    },
     {
       "date": "2026-12-20T15:04:00.153494+00:00",
       "cycle_position": 0,
