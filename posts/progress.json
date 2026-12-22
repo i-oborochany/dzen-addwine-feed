@@ -3,6 +3,13 @@
   "content_plan_index": 40,
   "history": [
     {
+      "date": "2026-12-22T17:27:27.659577+00:00",
+      "cycle_position": 1,
+      "topic_type": "russian",
+      "title": "Что расскажет дегустация вин Тамани и Анапы",
+      "source_url": ""
+    },
+    {
       "date": "2026-12-21T07:08:50.043576+00:00",
       "cycle_position": 5,
       "topic_type": "content_plan",
@@ -1900,7 +1907,7 @@
       "source_url": ""
     }
   ],
-  "last_russian_post": "2026-12-16T04:41:53.387212+00:00",
+  "last_russian_post": "2026-12-22T17:27:27.659603+00:00",
   "last_digest_post": "2026-12-20T15:04:00.153524+00:00",
   "last_spirits_post": "2026-12-19T18:03:09.331530+00:00",
   "last_food_post": "2026-12-17T16:16:52.010164+00:00",
