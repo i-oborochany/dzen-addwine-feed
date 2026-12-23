@@ -1,7 +1,14 @@
 {
-  "cycle_position": 1,
+  "cycle_position": 2,
   "content_plan_index": 40,
   "history": [
+    {
+      "date": "2026-12-23T07:09:34.025732+00:00",
+      "cycle_position": 1,
+      "topic_type": "trend",
+      "title": "Петнат: как делают игристое с осадком и каким оно бывает",
+      "source_url": ""
+    },
     {
       "date": "2026-12-22T17:27:27.659577+00:00",
       "cycle_position": 1,
